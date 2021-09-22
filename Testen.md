@@ -1,0 +1,1 @@
+Verder heb ik de website getest op verschillende devices, zoals mobile, tablet, laptop en desktop. Hierbij heb ik nergens problemen zien tegenkomen. Verder heb ik ook verschillende browsers zoals Safari, Google Chrome, Microsoft Edge en Mozilla Firefox getest. De website is goed responsive en Javascript werkt gelukkig prima.
