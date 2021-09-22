@@ -1,0 +1,1 @@
+Het visitekaartje is gemaakt in HTML, CSS & JS. Op deze website zijn gegevens te zien en worden mijn hobbies getoont.
